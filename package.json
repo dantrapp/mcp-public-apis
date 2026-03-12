@@ -1,0 +1,43 @@
+{
+  "name": "mcp-public-apis",
+  "version": "0.1.0",
+  "description": "Zero-config MCP server that gives AI agents instant access to 22 free public APIs. No API keys. No setup. Just plug in and go.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-public-apis": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "agents",
+    "public-apis",
+    "weather",
+    "crypto",
+    "geocoding",
+    "wikipedia",
+    "news"
+  ],
+  "author": "Dan Trapp / Digital Phoenix LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dantrapp/mcp-public-apis.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.13.14"
+  }
+}
